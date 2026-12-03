@@ -1,0 +1,41 @@
+--- Job Project.gms Start 12/02/26 18:55:40 54.6.0 38ab6eeb WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\GAMS\54\gmsprmNT.txt
+--- GAMS Parameters defined
+    Input "C:\Users\samto\OneDrive - USU\CEE6410\Github Local\CEE-6410-Torgersen-Gonzalez\Project.gms"
+    PageSize 0
+    ScrDir "C:\Users\samto\OneDrive - USU\CEE6410\Github Local\CEE-6410-Torgersen-Gonzalez\225w\"
+    SysDir C:\GAMS\54\
+    LogOption 3
+    AppendLog 1
+    ErrMsg 1
+    ErrorLog 99
+    IDE 1
+    LstTitleLeftAligned 1
+Licensee: Course License                                 G260818+0003Ac-GEN
+          Utah State University                                     DCE5615
+          225w\gamslice.dat
+          1d9a2824-f32d-4897
+          node:88380905 mem:32 cores:8 ipport:62493 v:2                    
+          Course license for use within the course and related course work
+          The time-limited license stops working on : Jun 14, 2027
+System information: 8 physical cores and 32 Gb physical memory detected
+GAMS 54.6.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- Project.gms(39) 3 Mb
+--- $echo File C:\Users\samto\OneDrive - USU\CEE6410\Github Local\CEE-6410-Torgersen-Gonzalez\import_tasks.txt
+--- Project.gms(54) 3 Mb
+--- call gdxxrw.exe LoganData.xlsx @import_tasks.txt
+
+GDXXRW           54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+**** Input file not found = C:\Users\samto\OneDrive - USU\CEE6410\Github Local\CEE-6410-Torgersen-Gonzalez\LoganData.xlsx
+Total time = 812 Ms
+--- Project.gms(55) 3 Mb
+***
+*** Abort "Error importing LoganData.xlsx! Check file name, sheet names, and ranges."
+***
+*** Error 343 in C:\Users\samto\OneDrive - USU\CEE6410\Github Local\CEE-6410-Torgersen-Gonzalez\Project.gms
+    Abort triggered by above statement
+--- Project.gms(55) 3 Mb 1 Error
+*** Status: Compilation error(s)
+--- Job Project.gms Stop 12/02/26 18:55:41 elapsed 0:00:01.067

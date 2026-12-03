@@ -1,0 +1,12 @@
+par=P_max        rng=Sites!A2:B40       rdim=1
+par=C_max        rng=Sites!A2:C40       rdim=1 cdim=0 ignoreColumns=B
+par=f_setup      rng=Sites!A2:D40       rdim=1 cdim=0 ignoreColumns=B,C
+
+par=D_dwell      rng=Zones!A2:B101      rdim=1
+par=J_jobs       rng=Zones!A2:C101      rdim=1 cdim=0 ignoreColumns=B
+
+par=Covers       rng=Coverage!A1:CW40   rdim=1 cdim=1
+par=RelocCost    rng=RelocCost!A1:AN40  rdim=1 cdim=1
+
+par=OriginDemand rng=Demand!A2:D1561    rdim=3
+par=DestDemand   rng=Demand!A2:E1561    rdim=3 cdim=0 ignoreColumns=D

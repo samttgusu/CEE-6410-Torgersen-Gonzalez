@@ -1,0 +1,76 @@
+GAMS 54.6.0  38ab6eeb Oct 14, 2026          WEX-WEI x86 64bit/MS Windows - 12/02/26 18:55:40 Page 1
+G e n e r a l   A l g e b r a i c   M o d e l i n g   S y s t e m
+C o m p i l a t i o n
+
+
+      CEE 6410 Fall 2026
+      December 02, 2026
+       
+      Samuel Torgersen-Gonzalez
+      s.torgersen-gonzalez@usu.edu
+      Talha Quddoos
+      talha.quddoos@usu.edu
+  10   
+GAMS 54.6.0  38ab6eeb Oct 14, 2026          WEX-WEI x86 64bit/MS Windows - 12/02/26 18:55:40 Page 2
+Optimal Placement of Micromobility Stations and Shared Vehicles
+C o m p i l a t i o n
+
+
+  12   
+  13  * ==============================================================================
+  14  * 1. SETS & INDICES
+  15  * ==============================================================================
+  16  Sets
+  17      i       "Candidate micromobility hub sites" / site1*site39 /
+  18      k       "Census blocks or demand zones in Logan" / zone1*zone100 /
+  19      t       "Time periods (AM Peak, Midday, PM Peak, Overnight)" / t1*t4 /
+  20      s       "Monte Carlo demand scenarios" / s1*s10 / ;
+  21   
+  22  Alias (i, j) ;
+  23   
+  24  * ==============================================================================
+  25  * 2. PARAMETERS & EXCEL IMPORT (GDXXRW)
+  26  * ==============================================================================
+  27  Parameters
+  28      P_max(i)            "Maximum parking spot capacity at site i"
+  29      C_max(i)            "Maximum charger capacity at site i"
+  30      f_setup(i)          "Fixed installation cost to open hub at site i ($)"
+  31      D_dwell(k)          "Dwelling units in zone k"
+  32      J_jobs(k)           "Jobs in zone k"
+  33      Covers(i,k)         "1 if zone k is within 0.125-mile buffer of site i, 0 otherwise"
+  34      RelocCost(i,j)      "Cost to relocate one bike from site i to site j ($/bike)"
+  35      OriginDemand(i,t,s) "Trip departures from site i at time t, scenario s"
+  36      DestDemand(i,t,s)   "Trip arrivals at site i at time t, scenario s" ;
+  37   
+  38  * --- Create instruction file for GDXXRW and convert Excel to GDX ---
+  53   
+  55  $abort "Error importing LoganData.xlsx! Check file name, sheet names, and ranges."
+****       $343
+**** 343  Abort triggered by above statement
+
+**** 1 ERROR(S)   0 WARNING(S)
+GAMS 54.6.0  38ab6eeb Oct 14, 2026          WEX-WEI x86 64bit/MS Windows - 12/02/26 18:55:40 Page 3
+Optimal Placement of Micromobility Stations and Shared Vehicles
+Include File Summary
+
+
+   SEQ   GLOBAL TYPE      PARENT   LOCAL  INCLVL  FILENAME
+
+     1        1 INPUT          0       0       0  C:\Users\samto\OneDrive - USU\CEE6410\Github Local\CEE-6410-Torgersen-Gonzalez\Project.gms
+     2       54 CALL           1      54       0  gdxxrw.exe LoganData.xlsx @import_tasks.txt
+
+
+COMPILATION TIME     =        1.062 SECONDS      3 MB  54.6.0 38ab6eeb WEX-WEI
+
+
+USER: Course License                                 G260818+0003Ac-GEN
+      Utah State University                                     DCE5615
+      License for teaching and research at degree granting institutions
+
+
+**** FILE SUMMARY
+
+Input      C:\Users\samto\OneDrive - USU\CEE6410\Github Local\CEE-6410-Torgersen-Gonzalez\Project.gms
+Output     C:\Users\samto\OneDrive - USU\CEE6410\Github Local\CEE-6410-Torgersen-Gonzalez\Project.lst
+
+**** USER ERROR(S) ENCOUNTERED
